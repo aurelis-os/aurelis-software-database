@@ -4,15 +4,15 @@
   "repo": "pkgforge-dev/Chrome-AppImage",
   "asset_suffix": "-anylinux-x86_64.AppImage",
   "version_regex": "([0-9.]+)@",
-  "version": "158.0.8127.36",
-  "version_changed_at": "2026-11-23T18:56:30Z",
-  "download_url": "https://github.com/pkgforge-dev/Chrome-AppImage/releases/download/158.0.8127.36%402026-11-23_1795460189/Google_Chrome-158.0.8127.36-anylinux-x86_64.AppImage",
-  "asset_name": "Google_Chrome-158.0.8127.36-anylinux-x86_64.AppImage",
-  "size": 60973288,
-  "sha256": "f686fac4226f3c2c207cd18c7f594012819f3ca5aaabf875a76f4d4ea8c3ccab",
-  "zsync_url": "https://github.com/pkgforge-dev/Chrome-AppImage/releases/download/158.0.8127.36%402026-11-23_1795460189/Google_Chrome-158.0.8127.36-anylinux-x86_64.AppImage.zsync",
+  "version": "158.0.8127.107",
+  "version_changed_at": "2026-12-02T07:37:31Z",
+  "download_url": "https://github.com/pkgforge-dev/Chrome-AppImage/releases/download/158.0.8127.107%402026-12-02_1796197050/Google_Chrome-158.0.8127.107-anylinux-x86_64.AppImage",
+  "asset_name": "Google_Chrome-158.0.8127.107-anylinux-x86_64.AppImage",
+  "size": 61072687,
+  "sha256": "b790baab44c5bacb9d3068f0e3fb9201899a4b89b64b2c401e0352fe3ef5c86e",
+  "zsync_url": "https://github.com/pkgforge-dev/Chrome-AppImage/releases/download/158.0.8127.107%402026-12-02_1796197050/Google_Chrome-158.0.8127.107-anylinux-x86_64.AppImage.zsync",
   "arch": "x86_64",
-  "published_at": "2026-11-23T18:56:30Z",
+  "published_at": "2026-12-02T07:37:31Z",
   "summary": "The browser built to be yours",
   "description": "Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.",
   "developer": "Google",
@@ -39,25 +39,25 @@
           "type": "source",
           "width": 1029,
           "height": 600,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-1_orig.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-1_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 438,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-1_752x438@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-1_752x438@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 363,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-1_624x363@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-1_624x363@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 130,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-1_224x130@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-1_224x130@1.png"
         }
       ]
     },
@@ -69,25 +69,25 @@
           "type": "source",
           "width": 1029,
           "height": 600,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-2_orig.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-2_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 438,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-2_752x438@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-2_752x438@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 363,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-2_624x363@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-2_624x363@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 130,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-2_224x130@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-2_224x130@1.png"
         }
       ]
     },
@@ -99,25 +99,25 @@
           "type": "source",
           "width": 1029,
           "height": 600,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-3_orig.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-3_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 438,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-3_752x438@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-3_752x438@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 363,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-3_624x363@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-3_624x363@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 130,
-          "url": "https://dl.flathub.org/media/com/google/Chrome/7461438e484f2abc7555c89a7224d2e7/screenshots/image-3_224x130@1.png"
+          "url": "https://dl.flathub.org/media/com/google/Chrome/8f82836dd0cd2c34c9fcec60acef2d41/screenshots/image-3_224x130@1.png"
         }
       ]
     }
