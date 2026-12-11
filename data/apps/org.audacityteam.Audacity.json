@@ -57,27 +57,27 @@
       "images": [
         {
           "type": "source",
-          "width": 1148,
-          "height": 723,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/screenshots/image-1_orig.png"
+          "width": 1200,
+          "height": 887,
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
-          "height": 473,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/screenshots/image-1_752x473@1.png"
+          "height": 555,
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_752x555@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
-          "height": 392,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/screenshots/image-1_624x392@1.png"
+          "height": 461,
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_624x461@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
-          "height": 141,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/0ad4a24524b6c06220649dc83a08ae81/screenshots/image-1_224x141@1.png"
+          "height": 165,
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_224x165@1.png"
         }
       ]
     }
