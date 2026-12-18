@@ -5,12 +5,12 @@
   "asset_suffix": "-x86_64.AppImage",
   "version_regex": "([0-9.]+)",
   "title_version_regex": "([0-9.]+)",
-  "version": "2026.3.1",
+  "version": "2026.3.2",
   "version_changed_at": "2026-10-13T18:43:06Z",
   "download_url": "https://github.com/valicm/PhpStorm-AppImage/releases/download/latest/PhpStorm-x86_64.AppImage",
   "asset_name": "PhpStorm-x86_64.AppImage",
-  "size": 1192819192,
-  "sha256": "c0a94f8a1ef1d6b035c9da1c9a6ec467860d02ba5eda765f86d5d69521a02e4f",
+  "size": 1230281208,
+  "sha256": "5ef4a5ac26a0dcfb437b3bf44a8397305a05b0f4d04a3385fc45c46f9aa60959",
   "zsync_url": "https://github.com/valicm/PhpStorm-AppImage/releases/download/latest/PhpStorm-x86_64.AppImage.zsync",
   "arch": "x86_64",
   "published_at": "2026-10-13T18:43:06Z",
@@ -41,31 +41,31 @@
           "type": "source",
           "width": 1554,
           "height": 980,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-1_orig.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-1_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 1248,
           "height": 787,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-1_1248x787@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-1_1248x787@1.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 474,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-1_752x474@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-1_752x474@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 393,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-1_624x393@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-1_624x393@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 141,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-1_224x141@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-1_224x141@1.png"
         }
       ]
     },
@@ -77,31 +77,31 @@
           "type": "source",
           "width": 3706,
           "height": 2105,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-2_orig.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-2_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 1248,
           "height": 708,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-2_1248x708@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-2_1248x708@1.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 427,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-2_752x427@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-2_752x427@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 354,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-2_624x354@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-2_624x354@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 127,
-          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/31d755b37fd92627e526c002612af34a/screenshots/image-2_224x127@1.png"
+          "url": "https://dl.flathub.org/media/com/jetbrains/PhpStorm/c754a3d7229fbe6c0c51588b52990c4a/screenshots/image-2_224x127@1.png"
         }
       ]
     }
