@@ -4,14 +4,14 @@
   "repo": "zydou/Mailspring-Linux",
   "asset_suffix": ".AppImage",
   "version_regex": "([0-9.]+)",
-  "version": "2.0.2",
-  "version_changed_at": "2026-12-16T10:04:20Z",
-  "download_url": "https://github.com/zydou/Mailspring-Linux/releases/download/2.0.2/mailspring-2.0.2-amd64.AppImage",
-  "asset_name": "mailspring-2.0.2-amd64.AppImage",
-  "size": 256607424,
-  "sha256": "44c2cff9ad2c29f677f0c7e8b8beccf34aa3dab3842544538607be7dbd9b6d7d",
+  "version": "2.0.3",
+  "version_changed_at": "2026-12-24T03:00:50Z",
+  "download_url": "https://github.com/zydou/Mailspring-Linux/releases/download/2.0.3/mailspring-2.0.3-amd64.AppImage",
+  "asset_name": "mailspring-2.0.3-amd64.AppImage",
+  "size": 256750784,
+  "sha256": "8677681d90c7568448a2250f690463f6bd34a273cbfb4cd33078737b0e846a24",
   "arch": "x86_64",
-  "published_at": "2026-12-16T10:04:20Z",
+  "published_at": "2026-12-24T03:00:50Z",
   "summary": "The best email app for people and teams at work",
   "description": "Mailspring is a new version of Nylas Mail maintained by one of the original authors. It's faster, leaner, and shipping today! It replaces the JavaScript sync code in Nylas Mail with a new C++ sync engine based on Mailcore2. It uses roughly half the RAM and CPU of Nylas Mail and idles with almost zero \"CPU Wakes\", which translates to great battery life. It also has an entirely revamped composer and other great new features.\nMailspring comes packed with powerful features like Unified Inbox, Snooze, Send Later, Mail Rules, Templates and more. Mailspring Pro, which you can unlock with a monthly subscription, adds even more features for people who send a ton of email: link tracking, read receipts, mailbox analytics, contact and company profiles. All of these features run in the client - Mailspring does not send your email credentials to the cloud.",
   "developer": "Mailspring",
@@ -47,25 +47,25 @@
           "type": "source",
           "width": 1572,
           "height": 652,
-          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/d7a10b1529dd5526c6f18eefb563fde8/screenshots/image-1_orig.png"
+          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/129f574b48c17c0b793bd3a81e382ac5/screenshots/image-1_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 311,
-          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/d7a10b1529dd5526c6f18eefb563fde8/screenshots/image-1_752x311@1.png"
+          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/129f574b48c17c0b793bd3a81e382ac5/screenshots/image-1_752x311@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 258,
-          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/d7a10b1529dd5526c6f18eefb563fde8/screenshots/image-1_624x258@1.png"
+          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/129f574b48c17c0b793bd3a81e382ac5/screenshots/image-1_624x258@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 92,
-          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/d7a10b1529dd5526c6f18eefb563fde8/screenshots/image-1_224x92@1.png"
+          "url": "https://dl.flathub.org/media/com/getmailspring/Mailspring/129f574b48c17c0b793bd3a81e382ac5/screenshots/image-1_224x92@1.png"
         }
       ]
     }

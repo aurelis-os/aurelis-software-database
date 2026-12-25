@@ -4,15 +4,15 @@
   "repo": "pkgforge-dev/Audacity-AppImage-Enhanced",
   "asset_suffix": "-x86_64.AppImage",
   "version_regex": "([0-9.-]+)@",
-  "version": "3.7.9-1",
-  "version_changed_at": "2026-12-02T07:44:00Z",
-  "download_url": "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-1%402026-12-02_1796197439/Audacity-3.7.9-1-anylinux-x86_64.AppImage",
-  "asset_name": "Audacity-3.7.9-1-anylinux-x86_64.AppImage",
-  "size": 47971158,
-  "sha256": "7faf457f5c5df8c32d2b23d162667c96616838bfde1891f019ef4ae6931cb177",
-  "zsync_url": "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-1%402026-12-02_1796197439/Audacity-3.7.9-1-anylinux-x86_64.AppImage.zsync",
+  "version": "3.7.9-2",
+  "version_changed_at": "2026-12-22T18:51:20Z",
+  "download_url": "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-2%402026-12-22_1797965479/Audacity-3.7.9-2-anylinux-x86_64.AppImage",
+  "asset_name": "Audacity-3.7.9-2-anylinux-x86_64.AppImage",
+  "size": 47704542,
+  "sha256": "856fe409b993d028273e22dcd79b7912491067a1408a03fcab9f5f23ba7289e1",
+  "zsync_url": "https://github.com/pkgforge-dev/Audacity-AppImage-Enhanced/releases/download/3.7.9-2%402026-12-22_1797965479/Audacity-3.7.9-2-anylinux-x86_64.AppImage.zsync",
   "arch": "x86_64",
-  "published_at": "2026-12-02T07:44:00Z",
+  "published_at": "2026-12-22T18:51:20Z",
   "summary": "Audacity is the world's most popular audio editing and recording app",
   "description": "Audacity is the world's most popular audio editing and recording app.\nYou can use Audacity to:\nRecord live audio\nConvert tapes and records into digital recordings or CDs\nEdit WAV, AIFF, FLAC, MP2, MP3 or Ogg Vorbis sound files\nCut, copy, splice or mix sounds together\nChange the speed or pitch of a recording\nApply a wide range of other effects to audio recordings\nand much more!",
   "developer": "Muse Group",
@@ -59,25 +59,25 @@
           "type": "source",
           "width": 1200,
           "height": 887,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_orig.png"
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/screenshots/image-1_orig.png"
         },
         {
           "type": "thumbnail",
           "width": 752,
           "height": 555,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_752x555@1.png"
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/screenshots/image-1_752x555@1.png"
         },
         {
           "type": "thumbnail",
           "width": 624,
           "height": 461,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_624x461@1.png"
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/screenshots/image-1_624x461@1.png"
         },
         {
           "type": "thumbnail",
           "width": 224,
           "height": 165,
-          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/4f611ff783630fd884cc53fd9d962407/screenshots/image-1_224x165@1.png"
+          "url": "https://dl.flathub.org/media/org/audacityteam/Audacity/328ca25127053f930b25b91e8fac12d9/screenshots/image-1_224x165@1.png"
         }
       ]
     }
